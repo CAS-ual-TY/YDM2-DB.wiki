@@ -1,4 +1,4 @@
-Key Value Type
+Key Value-Type
 
 # General
 **name** String  
@@ -16,7 +16,7 @@ Key Value Type
 ## type "Monster"
 **attribute** "DARK"/"DIVINE"/"EARTH"/"FIRE"/"LIGHT"/"WATER"/"WIND"  
 **atk** Integer  
-**species** ""/"Aqua"/"Beast"/"Beast-Warrior"/"Creator-God"/"Cyberse"/"Dinosaur"/"Divine-Beast"/"Dragon"/"Fairy"/"Fiend"/"Fish"/"Insect"/"Machine"/"Plant"/"Psychic"/"Pyro"/"Reptile"/"Rock"/"Sea Serpent"/"Spellcaster"/"Thunder"/"Warrior"/"Winged Beast"  
+**species** "Aqua"/"Beast"/"Beast-Warrior"/"Creator-God"/"Cyberse"/"Dinosaur"/"Divine-Beast"/"Dragon"/"Fairy"/"Fiend"/"Fish"/"Insect"/"Machine"/"Plant"/"Psychic"/"Pyro"/"Reptile"/"Rock"/"Sea Serpent"/"Spellcaster"/"Thunder"/"Warrior"/"Winged Beast"  
 **monster_type** ""/"Ritual"/"Fusion"/"Synchro"/"Xyz"/"Pendulum"/"Link"  
 **is_pendulum** true/false  
 **ability** "Toon"/"Union"/"Spirit"/"Gemini"/"Flip"  
