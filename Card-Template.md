@@ -35,8 +35,8 @@ Key Value-Type
 
 ### is_pendulum true
 **pendulum_text** String  
-**stars_left** Integer  
-**stars_right** Integer  
+**pendulum_scale_left_blue** Integer  
+**pendulum_scale_right_red** Integer  
 
 
 
