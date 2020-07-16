@@ -42,9 +42,9 @@ Key Value Type
 
 Display Order:
 
-<Species>
-Ritual / Fusion / Xyz / Synchro
-Pendulum
-Toon / Union / Spirit / Gemini / Flip
-Tuner
-Effect / Normal
+<Species>  
+Ritual / Fusion / Xyz / Synchro  
+Pendulum  
+Toon / Union / Spirit / Gemini / Flip  
+Tuner  
+Effect / Normal  
