@@ -20,7 +20,6 @@ Key Value-Type
 **monster_type** ""/"Ritual"/"Fusion"/"Synchro"/"Xyz"/"Pendulum"/"Link"  
 **is_pendulum** true/false  
 **ability** "Toon"/"Union"/"Spirit"/"Gemini"/"Flip"  
-**is_tuner** true/false  
 **has_effect** true/false // true = "Effect" type; false = "Normal" type  
 
 ### monster_type ""/"Ritual"/"Fusion"/"Synchro"/"Xyz"
@@ -28,6 +27,7 @@ Key Value-Type
 
 #### monster_type ""/"Ritual"/"Fusion"/"Synchro"
 **level** Integer  
+**is_tuner** true/false  
 
 #### monster_type "Xyz"
 **rank** Integer  
