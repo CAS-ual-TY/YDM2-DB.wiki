@@ -22,8 +22,10 @@ Key Value-Type
 **ability** "Toon"/"Union"/"Spirit"/"Gemini"/"Flip"  
 **has_effect** true/false // true = "Effect" type; false = "Normal" type  
 
-### monster_type ""/"Ritual"/"Fusion"/"Synchro"
+### monster_type ""/"Ritual"/"Fusion"/"Synchro"/"Xyz"
 **def** Integer  
+
+### monster_type ""/"Ritual"/"Fusion"/"Synchro"
 **level** Integer  
 
 ### monster_type "Xyz"
