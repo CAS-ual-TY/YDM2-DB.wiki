@@ -25,10 +25,10 @@ Key Value-Type
 ### monster_type ""/"Ritual"/"Fusion"/"Synchro"/"Xyz"
 **def** Integer  
 
-### monster_type ""/"Ritual"/"Fusion"/"Synchro"
+#### monster_type ""/"Ritual"/"Fusion"/"Synchro"
 **level** Integer  
 
-### monster_type "Xyz"
+#### monster_type "Xyz"
 **rank** Integer  
 
 ### monster_type "Link"
