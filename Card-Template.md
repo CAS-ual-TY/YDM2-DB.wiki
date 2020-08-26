@@ -44,7 +44,7 @@ Key Value-Type
 
 
 
-Display Order:
+Display Order:  
 
 <Species>  
 Ritual / Fusion / Xyz / Synchro  
