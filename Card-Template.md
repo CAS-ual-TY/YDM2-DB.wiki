@@ -2,8 +2,9 @@ Key Value-Type
 
 # General
 **name** String  
-**id** Integer // Unique id  
-**is_illegal** true/false  
+**id** Long // Unique id  
+**illegal** true/false  
+**custom** true/false  
 **text** String  
 **type** "Monster"/"Spell"/"Trap"  
 
