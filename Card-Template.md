@@ -3,8 +3,8 @@ Key Value-Type
 # General
 **name** String  
 **id** Long // Unique id  
-**illegal** true/false  
-**custom** true/false  
+**is_illegal** true/false  
+**is_custom** true/false  
 **text** String  
 **type** "Monster"/"Spell"/"Trap"  
 
