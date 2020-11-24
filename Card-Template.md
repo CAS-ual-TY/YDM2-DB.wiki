@@ -15,7 +15,7 @@ Key Value-Type
 **trap_type** "Normal"/"Continuous"/"Counter"  
 
 ## type "Monster"
-**attribute** String // eg. "DIVINE"/"FIRE"/"LIGHT"
+**attribute** String // eg. "DIVINE"/"FIRE"/"LIGHT"  
 **atk** Integer // -1 represents '?'  
 **species** String // "Beast-Warrior"/"Dinosaur"/"Machine"/"Winged Beast"  
 **monster_type** ""/"Ritual"/"Fusion"/"Synchro"/"Xyz"/"Pendulum"/"Link"  
