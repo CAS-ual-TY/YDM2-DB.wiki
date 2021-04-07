@@ -1,3 +1,5 @@
+The easiest way to create cards is to just copy a card file of the same card type and adjust it. On this page there is a list of all json attributes.
+
 Key Value-Type
 
 # General
