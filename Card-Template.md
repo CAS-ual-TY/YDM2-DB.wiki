@@ -1,11 +1,12 @@
 Key Value-Type
 
 # General
+**id** Long // Unique identifier  
 **name** String  
-**id** Long // Unique id  
 **is_illegal** true/false  
-**is_custom** true/false  
-**text** String  
+**is_custom** true/false // Marks the card as "Custom Card"  
+**text** String // Card description  
+**images** String[] // Direct links to the card images (jpg or png); array index represents art variant index (ArrayIndex + 1 = Card Art Variant)  
 **type** "Monster"/"Spell"/"Trap"  
 
 ## type "Spell"
@@ -17,8 +18,8 @@ Key Value-Type
 ## type "Monster"
 **attribute** String // eg. "DIVINE"/"FIRE"/"LIGHT"  
 **atk** Integer // -1 represents '?'  
-**species** String // "Beast-Warrior"/"Dinosaur"/"Machine"/"Winged Beast"  
-**monster_type** ""/"Ritual"/"Fusion"/"Synchro"/"Xyz"/"Pendulum"/"Link"  
+**species** String // eg. "Beast-Warrior"/"Dinosaur"/"Machine"/"Winged Beast"  
+**monster_type** ""/"Ritual"/"Fusion"/"Synchro"/"Xyz"/"Pendulum"/"Link" // "" represents Normal or Effect monsters  
 **is_pendulum** true/false  
 **ability** String // eg. "Toon"/"Spirit"/"Flip"; Not "Tuner" (see below)  
 **has_effect** true/false // true = "Effect" type; false = "Normal" type  
@@ -35,7 +36,7 @@ Key Value-Type
 
 ### monster_type "Link"
 **link_rating** Integer  
-**link_arrows** Integer // Sum of 2^i with i being the index of the link marker, 0 starting at top left, continuing clockwise (so eg. only top arrow is 2 (2^1), only left arrow is 128 (2^7), both arrows is 130 (2^2 + 2^7 = 2 + 128) etc.)  
+**link_arrows** String[] // Allowed entries (0-8) are "Top", "Top-Right", "Right", "Bottom-Right", "Bottom", "Bottom-Left", "Left", "Top-Left"  
 
 ### is_pendulum true
 **pendulum_text** String  
