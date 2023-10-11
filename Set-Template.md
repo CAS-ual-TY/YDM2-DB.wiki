@@ -10,7 +10,7 @@ The easiest way to create sets is to just copy a set file with similar pull-rati
 `pull_type` "distribution"/"composition"/"full" // How cards are pulled; "distribution" allows customization of pull-ratios, slots, etc.; "composition" makes you define and open a bunch of sub-sets; "full" makes you pull all cards listed in this set  
 
 #### 1.1. If `pull_type` "distribution"
-`distribution` String // eg. "booster_pack_without_rare_with_starlight_rare"; The filename (without the file-ending) of the distribution to use  
+`distribution` String // eg. "booster_pack_without_rare_with_starlight_rare"; The name of the distribution to use  
 `cards` CardEntry[] // All cards of this set; Format is defined below  
 
 ### `CardEntry` type
