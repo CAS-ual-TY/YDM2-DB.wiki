@@ -16,12 +16,12 @@ The easiest way to create cards is to just copy a card file of the same card typ
 `trap_type` "Normal"/"Continuous"/"Counter"  
 
 ### 1.3. If `type` "Monster"
-`attribute` String // eg. "DIVINE"/"FIRE"/"LIGHT"  
+`attribute` String // eg. "DIVINE"/"FIRE"/"LIGHT"... you may define a custom attribute  
 `atk` Integer // -1 represents '?'  
-`species` String // eg. "Beast-Warrior"/"Dinosaur"/"Machine"/"Winged Beast"  
+`species` String // eg. "Beast-Warrior"/"Dinosaur"/"Machine"/"Winged Beast"... you may define a custom species  
 `monster_type` ""/"Ritual"/"Fusion"/"Synchro"/"Xyz"/"Pendulum"/"Link" // "" represents Normal or Effect monsters  
 `is_pendulum` true/false  
-`ability` String // eg. "Toon"/"Spirit"/"Flip"; Not "Tuner" (see below)  
+`ability` String // eg. "Toon"/"Spirit"/"Flip"... but **NOT "Tuner"** (see below), you may define a custom ability  
 `has_effect` true/false // true = "Effect" type; false = "Normal" type  
 
 #### 1.3.1. If `monster_type` ""/"Ritual"/"Fusion"/"Synchro"/"Xyz"
